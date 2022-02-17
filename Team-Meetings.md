@@ -4,4 +4,13 @@ Team Members Present: Saif, Mohammed, Srija, Emil, Tanvir, Vaishu, Emil
 Discussed the Functional and Non Functional Requirements for the project. Got a baseline of 15 Functional Requirements and 5 Non Functional Requirements. Added these requirements to the Issue tab on GitHub. Started to brainstorm on potential requirements that are needed to be done for Sprint 1
 
 # Meeting 2 2/16/22
-Team Members Present: Saif, Mohammed, Emil
+Team Members Present: Saif, Mohammed, Emil, Tanvir, Srija
+
+Discussed the different Functionalities that were left that needed to be done. Assigned the task to group members that they must complete by the first sprint demo. Shared what has been coded so far.
+
+Saif: Working on Finishing up the Questionaire Activity, Personalization
+Tanvir: Calorie Counter and Water Tracker
+Emil: Front End Work For App
+Srija: Front End Work As Well
+Mohammed: Physical Tracker
+Vaishu: Backend Support

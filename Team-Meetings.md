@@ -14,3 +14,8 @@ Emil: Front End Work For App
 Srija: Front End Work As Well
 Mohammed: Physical Tracker
 Vaishu: Backend Support
+
+# Meeting 3 2/20/22
+Team Members Present: Mohammed, Emil, Saif, Tanvir, Vaishu, Srija
+
+Troubleshot the different problems that Team members were having with code. Shared what we had accomplished to this point. Discussed and Tested Merging to Main and Resolving Conflicts.

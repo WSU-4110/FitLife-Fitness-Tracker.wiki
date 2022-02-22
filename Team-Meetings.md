@@ -8,12 +8,12 @@ Team Members Present: Saif, Mohammed, Emil, Tanvir, Srija
 
 Discussed the different Functionalities that were left that needed to be done. Assigned the task to group members that they must complete by the first sprint demo. Shared what has been coded so far.
 
-Saif: Working on Finishing up the Questionaire Activity, Personalization
-Tanvir: Calorie Counter and Water Tracker
-Emil: Front End Work For App
-Srija: Front End Work As Well
-Mohammed: Physical Tracker
-Vaishu: Backend Support
+* Saif: Working on Finishing up the Questionaire Activity, Personalization
+* Tanvir: Calorie Counter and Water Tracker
+* Emil: Front End Work For App
+* Srija: Front End Work As Well
+* Mohammed: Physical Tracker
+* Vaishu: Backend Support
 
 # Meeting 3 2/20/22
 Team Members Present: Mohammed, Emil, Saif, Tanvir, Vaishu, Srija

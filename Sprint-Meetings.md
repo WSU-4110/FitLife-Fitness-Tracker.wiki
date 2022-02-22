@@ -5,6 +5,5 @@ In this Sprint Meeting, we are focusing on getting the UI of our app down. The m
 * Fr8 Personalization
 * Fr6 Fitness Questionnaire
 * Fr7 Water Tracker
-* Fr14 User Feedback
-
+* Fr9 Login and Signup
 This Sprint Our Focus is getting our database working so we can store user data. With its task completed the other task should be done with ease hopefully.

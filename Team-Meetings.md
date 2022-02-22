@@ -18,4 +18,10 @@ Vaishu: Backend Support
 # Meeting 3 2/20/22
 Team Members Present: Mohammed, Emil, Saif, Tanvir, Vaishu, Srija
 
-Troubleshot the different problems that Team members were having with code. Shared what we had accomplished to this point. Discussed and Tested Merging to Main and Resolving Conflicts.
+Started off by troubleshooting the different problems that Team members were having with code. Shared what we had accomplished to this point. Discussed and Tested Merging to Main and Resolving Conflicts.
+
+# Meeting 4 2/22/22
+Team Members Present: Saif, Mohammed, Srija, Tanvir
+
+Discussed what was left that needed to be done for the Sprint 1 Presentation. Showed the different functions that we were working on. Decided when we should commit to the Main branch so our project is up to date for everything.
+

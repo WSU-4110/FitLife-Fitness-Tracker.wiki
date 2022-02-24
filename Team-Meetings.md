@@ -30,7 +30,7 @@ Team Members Present: Saif, Tanvir, Emil, Mohammed, Srija, Vaishu
 
 Fixed the Meal Tracker and Water Tracking functionality together as a team member was having trouble with some parts. Started to merge branches on to main. Discussed what we should do to prepare for the Sprint 1 Presentation that is on 2/24/22.
 
-# Meeting 4 2/24/22
+# Meeting 5 2/24/22
 Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
 
 Merged all the work that we as a team had done and merged that to the main branch. When we were merging there were some conflicts so most of the time we were spending time troubleshooting and fixing the conflicts. After the merging was complete the team spent time on how to break down the sprint 1 meeting and what must the done.

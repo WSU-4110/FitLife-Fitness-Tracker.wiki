@@ -1,9 +1,9 @@
-# Meeting 1 2/2/22
+# Meeting 1: 2/2/22
 Team Members Present: Saif, Mohammed, Srija, Emil, Tanvir, Vaishu, Emil
 
 Discussed the Functional and Non Functional Requirements for the project. Got a baseline of 15 Functional Requirements and 5 Non Functional Requirements. Added these requirements to the Issue tab on GitHub. Started to brainstorm on potential requirements that are needed to be done for Sprint 1
 
-# Meeting 2 2/16/22
+# Meeting 2: 2/16/22
 Team Members Present: Saif, Mohammed, Emil, Tanvir, Srija
 
 Discussed the different Functionalities that were left that needed to be done. Assigned the task to group members that they must complete by the first sprint demo. Shared what has been coded so far.
@@ -15,22 +15,22 @@ Discussed the different Functionalities that were left that needed to be done. A
 * Mohammed: Physical Tracker
 * Vaishu: Backend Support
 
-# Meeting 3 2/20/22
+# Meeting 3: 2/20/22
 Team Members Present: Mohammed, Emil, Saif, Tanvir, Vaishu, Srija
 
 Started off by troubleshooting the different problems that Team members were having with code. Shared what we had accomplished to this point. Discussed and Tested Merging to Main and Resolving Conflicts.
 
-# Meeting 4 2/22/22
+# Meeting 4: 2/22/22
 Team Members Present: Saif, Mohammed, Srija, Tanvir
 
 Discussed what was left that needed to be done for the Sprint 1 Presentation. Showed the different functions that we were working on. Decided when we should commit to the Main branch so our project is up to date for everything.
 
-# Meeting 5 2/23/22
+# Meeting 5: 2/23/22
 Team Members Present: Saif, Tanvir, Emil, Mohammed, Srija, Vaishu
 
 Fixed the Meal Tracker and Water Tracking functionality together as a team member was having trouble with some parts. Started to merge branches on to main. Discussed what we should do to prepare for the Sprint 1 Presentation that is on 2/24/22.
 
-# Meeting 6 2/24/22
+# Meeting 6: 2/24/22
 Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
 
 Merged all the work that we as a team had done and merged that to the main branch. When we were merging there were some conflicts so most of the time we were spending time troubleshooting and fixing the conflicts. After the merging was complete the team spent time on how to break down the sprint 1 meeting and what must the done.

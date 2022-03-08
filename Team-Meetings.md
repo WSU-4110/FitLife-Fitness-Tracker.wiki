@@ -35,3 +35,14 @@ Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
 
 Merged all the work that we as a team had done and merged that to the main branch. When we were merging there were some conflicts so most of the time we were spending time troubleshooting and fixing the conflicts. After the merging was complete the team spent time on how to break down the sprint 1 meeting and what must the done.
 
+# Meetin 7: 3/8/22
+Team Members Present: Saif, Emil, Srija, Mohammed, Tanvir
+
+Discussed the Different Functionalities that we wanted to complete for Sprint 2 and divided up the work accordingly.
+
+* Saif: Working on Adding Friends and Social Aspect of the Application
+* Tanvir: Reminders and Notification
+* Mohammed: Timely Review, Update Physical Activity Tracking
+* Emil: Leaderboard with Srija
+* Srija: Leaderboard with Emil
+* Vaishu: Fix Front End, make it prettier. Make buttons at the bottom more like Twitter for reference

@@ -35,7 +35,7 @@ Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
 
 Merged all the work that we as a team had done and merged that to the main branch. When we were merging there were some conflicts so most of the time we were spending time troubleshooting and fixing the conflicts. After the merging was complete the team spent time on how to break down the sprint 1 meeting and what must the done.
 
-# Meetin 7: 3/8/22
+# Meeting 7: 3/8/22
 Team Members Present: Saif, Emil, Srija, Mohammed, Tanvir
 
 Discussed the Different Functionalities that we wanted to complete for Sprint 2 and divided up the work accordingly.
@@ -46,3 +46,18 @@ Discussed the Different Functionalities that we wanted to complete for Sprint 2 
 * Emil: Leaderboard with Srija
 * Srija: Leaderboard with Emil
 * Vaishu: Fix Front End, make it prettier. Make buttons at the bottom more like Twitter for reference
+
+# Meeting 8: 3/21/22
+Team Members Present: Saif, Emil, Mohammed, Tanvir
+
+Team members met after spring break to talk about what we had done to prepare for this sprint 2 presentations. Members showed off their code and any problems that they had while coding. Some setbacks had come in where some of the goals may have been too advanced for the time that we had. Two team members had issues with the android emulator and could not test code. This led to other team members testing for them.
+
+# Meeting 9: 3/23/22
+Team Members Present: Saif, Emil, Mohammed, Tanvir
+
+Last-minute code fixes for the functionality. Time was not on our side so some of the functionalities were left incomplete, to be worked on in sprint 3. Started the merging process for all of our branches. Did a code review as well for each pull request to development. This was done to get rid of errors within merging.
+
+# Meeting 10: 3/24/22
+Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
+
+After Code Review was completed we all merged the branches to develop. We went over what we would present. Talked about presentation points and the order that we would present them in.

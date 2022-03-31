@@ -60,4 +60,4 @@ Last-minute code fixes for the functionality. Time was not on our side so some o
 # Meeting 10: 3/24/22
 Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
 
-After Code Review was completed we all merged the branches to develop. We went over what we would present. Talked about presentation points and the order that we would present them in.
+After Code Review was completed we all merged the branches to develop. We went over what we would present. Talked about presentation points and the order that we would present them.

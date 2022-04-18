@@ -25,9 +25,9 @@ The focus is to start shifting more to the social and community aspect of the ap
 
 # Sprint 2 Retrospective
 
-# # What Went Well
+## What Went Well
 
-# # What Could Have Been Better
+## What Could Have Been Better
 
-# # 
+#
 This Sprint could have gone much better. Time really got to us and we could not fix some of the functional requirements before the Sprint 2 deadline. This is definitely a learning experience and something we must focus on. Just because we had a good sprint 1 does not mean that we can let go of our energy for the next sprints. Deffinilty is a learning experience and something we can hopefully work on for the last sprint. Most of our functional requirements did have substance but some of them just did not work. For the next sprint, we must fix these issues before we can start working on the next batch of functional requirements. Some team members also need to put in more effort than others, seems like they are falling behind, but hopefully, that is not a problem for Sprint 3.

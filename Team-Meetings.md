@@ -70,8 +70,4 @@ Discussed the functionalities that we have left and assigned the work accordingl
 # Meeting 12: 4/17/22
 Team Members Present: Saif, Mohammed, Emil, Tanvir, Srija, Vaishu
 
-Showed each team member what we had committed. Went over the problems that we had with unit testing and how to fix them so we could integrate with the project and TravisCI. Talked about potential bugs we have and what we have left to do with our functionalities assigned. Gearing up for Final Presentaiton.
-
-
-
-# Meeting 12:
+Showed each team member what we had committed. Went over the problems that we had with unit testing and how to fix them so we could integrate with the project and TravisCI. Talked about potential bugs we have and what we have left to do with our functionalities assigned. Gearing up for Final Presentation.

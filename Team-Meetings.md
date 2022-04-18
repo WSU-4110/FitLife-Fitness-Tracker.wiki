@@ -60,4 +60,18 @@ Last-minute code fixes for the functionality. Time was not on our side so some o
 # Meeting 10: 3/24/22
 Team Members Present: Saif, Emil, Srija, Vaishu, Mohammed, Tanvir
 
-After Code Review was completed we all merged the branches to develop. We went over what we would present. Talked about presentation points and the order that we would present them.
+After Code Review was completed we all merged the branches to develop. We went over what we would present. Talked about presentation points and the order in which we would present them.
+
+# Meeting 11: 4/10/22
+Team Members Present: Saif, Srija, Mohamed, Tanvir
+
+Discussed the functionalities that we have left and assigned the work accordingly. Started some discussion about unit testing, but nothing too serious. Sprint 3 final push pretty much.
+
+# Meeting 12: 4/17/22
+Team Members Present: Saif, Mohammed, Emil, Tanvir, Srija, Vaishu
+
+Showed each team member what we had committed. Went over the problems that we had with unit testing and how to fix them so we could integrate with the project and TravisCI. Talked about potential bugs we have and what we have left to do with our functionalities assigned. Gearing up for Final Presentaiton.
+
+
+
+# Meeting 12:

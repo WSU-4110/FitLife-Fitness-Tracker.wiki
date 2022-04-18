@@ -9,9 +9,18 @@ In this Sprint Meeting, we are focusing on getting the UI of our app down. The m
 This Sprint Our Focus is getting our database working so we can store user data. With its task completed the other task should be done with ease hopefully.
 
 # Sprint 1 Retrospective
+## Overall Summary
 Overall the group did a pretty good job for this sprint. All the functional requirements that we wanted to have done for this sprint were met and we even exceeded some of our own expectations. For the next sprint what could be improved is the workload and how we split that up amongst members. We need to do a better job of having the entire team working as a unit so allocation of work needs to be done better, make sure everyone is involved. For the next sprint, we are thinking about focusing more on the social aspect of the application and the completion aspect. Adding friends, creating a leaderboard, user feedback, an update method for the user bios displaying that change to the user (timely review), and adding daily challenges are some of the functional requirements we want to be done by the next sprint.
 
-# # What Went Well
+## What Went Well
+This Sprint Went Especially Well considering that this was our first time doing this sort of project. All of the functionality that we wanted to complete was completed and even more. Very proud of what we accomplished and glad 
+
+## What Could Have Gone Better
+The main thing that could have gone better for this sprint is the way we handled technological issues. Two of our team members had issues with android studio and these were not dealt with until the very last minute. Need to fix it for the next sprint, so just better communication skills.
+
+## What We Need to Do For Next Time
+For Next Sprint we Just Have to Keep the pace that we already have set and do a better job communicating. Overall we did a very good job and just have to keep the same energy.
+
 
 # Sprint 2 Meeting
 Discussed what the plan was that we were going to do for the next Sprint. Discussed potential problems with some of the functional requirements.
@@ -24,10 +33,13 @@ Discussed what the plan was that we were going to do for the next Sprint. Discus
 The focus is to start shifting more to the social and community aspect of the application.
 
 # Sprint 2 Retrospective
+## Overall Summary
+This Sprint could have gone much better. Time really got to us and we could not fix some of the functional requirements before the Sprint 2 deadline. This is definitely a learning experience and something we must focus on. Just because we had a good sprint 1 does not mean that we can let go of our energy for the next sprints. Deffinilty is a learning experience and something we can hopefully work on for the last sprint. Most of our functional requirements did have substance but some of them just did not work. For the next sprint, we must fix these issues before we can start working on the next batch of functional requirements. Some team members also need to put in more effort than others, seems like they are falling behind, but hopefully, that is not a problem for Sprint 3.
 
 ## What Went Well
 
 ## What Could Have Been Better
 
-#
-This Sprint could have gone much better. Time really got to us and we could not fix some of the functional requirements before the Sprint 2 deadline. This is definitely a learning experience and something we must focus on. Just because we had a good sprint 1 does not mean that we can let go of our energy for the next sprints. Deffinilty is a learning experience and something we can hopefully work on for the last sprint. Most of our functional requirements did have substance but some of them just did not work. For the next sprint, we must fix these issues before we can start working on the next batch of functional requirements. Some team members also need to put in more effort than others, seems like they are falling behind, but hopefully, that is not a problem for Sprint 3.
+## What We Need to Do for Next Time
+
+

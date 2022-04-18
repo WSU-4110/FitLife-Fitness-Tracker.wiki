@@ -42,4 +42,13 @@ This Sprint could have gone much better. Time really got to us and we could not 
 
 ## What We Need to Do for Next Time
 
+# Sprint 3 Meeting
+Discussed the Plan of Action for the Next Sprint. This sprint just has finished the requirements that we have left to do, which is only 4 because we had completed 6 for Sprint 2. 
+* Fr Group Challenges
+* Fr User Feedback
+* Fr Competition Aspect
+* Fr Meal Planning
+We also need to fix some functionality from spring 2 such as leaderboard updating points and the timely review application working. We need to implement unit tests as well. Also need to get a working table for the leaderboard out as well.
+
+
 

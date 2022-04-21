@@ -71,3 +71,18 @@ Discussed the functionalities that we have left and assigned the work accordingl
 Team Members Present: Saif, Mohammed, Emil, Tanvir, Srija, Vaishu
 
 Showed each team member what we had committed. Went over the problems that we had with unit testing and how to fix them so we could integrate with the project and TravisCI. Talked about potential bugs we have and what we have left to do with our functionalities assigned. Gearing up for Final Presentation.
+
+# Meeting 13: 4/19/22
+Team Members Present: Saif, Mohammed, Tanvir, Emil, Srija, Vaishu
+
+Got together and started working on our unit test. Before this, our unit tests were not functional and we needed to get 36 done. We were able to get 15 working unit tests done with the plan of having a select team member implement the rest. The team member was using the previous unit test from out team members.
+
+# Meeting 14 4/20/22
+Team Members Present: Saif, Mohammed, Tanvir, Emil, Srija, Vaishu
+
+Got together to see if we had any problems with our code. Debugged the different team members' code and made sure that everything was working correctly. Spent the majority of the time debugging and after that, we started making a game plan for our presentation.
+
+# Meeting 15 4/21/22
+Team Members Present: Saif, Mohammed, Tanvir, Emil, Srija, Vaishu
+
+Started Merging all branches to our development branch and started doing some code reviews as well. Focused on getting rid of conflicts that we had and making sure the app worked perfectly.

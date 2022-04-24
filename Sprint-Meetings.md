@@ -53,5 +53,14 @@ Discussed the Plan of Action for the Next Sprint. This sprint just has finished 
 * Fr Meal Planning
 We also need to fix some functionality from spring 2 such as leaderboard updating points and the timely review application working. We need to implement unit tests as well. Also need to get a working table for the leaderboard out as well.
 
+# Sprint 3 Retrospective
+## Overall Summary
+
+## What Went Well
+
+## What Could Have Been Better
+
+## What We Need to Do For Next Time
+
 
 

@@ -55,12 +55,16 @@ We also need to fix some functionality from spring 2 such as leaderboard updatin
 
 # Sprint 3 Retrospective
 ## Overall Summary
+Overall this Sprint ended on a high note. We were able to get everything we wanted to get done with time to spare. The efficiency for this Sprint was very good compared to the other sprints. Things that could have gone better were more contributions from the whole team. Still had some team members not fully contribute to GitHub which is a big issue that needs to be taken into account for future projects. In terms of communications, most of the team did an amazing job in solving bugs early and asking for help right when they needed to. For future classes and projects, we need to learn how to work more proactive together as a team, but we believe that we still did a really good job this semester.
 
 ## What Went Well
+The biggest thing that went well this sprint was our communication. We were able to work together on catching bugs early and fixing those in time before the presentation. We were also able to fix our functionalities from sprint 2 as well which was a big step for our overall productivity. In this sprint, most of the team was in sync and did a very good job contributing.
 
 ## What Could Have Been Better
+The main thing that could have gone better was having all our team members contribute to the sprint. Not everyone contributed, which kind of hindered the potential we had for our application. Need to be more active with the project for next time.
 
 ## What We Need to Do For Next Time
+For next time, most of us do not have to really change anything. We worked extremely well this sprint and did a really good job at that. Some communications and collaborations skills need to be tweaked, but overall the majority did a very nice job.
 
 
 
